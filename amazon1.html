@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amazon Product Cards</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#fff;
+    padding:20px;
+}
+
+.title{
+    margin-bottom:20px;
+}
+
+.title h2{
+    font-size:28px;
+}
+
+.title p{
+    color:#666;
+    font-size:14px;
+}
+
+.container{
+    display:flex;
+    gap:20px;
+    overflow-x:auto;
+}
+
+.card{
+    min-width:280px;
+    border:1px solid #ddd;
+    padding:10px;
+    border-radius:8px;
+    background:#fff;
+    transition:.3s;
+}
+
+.card:hover{
+    box-shadow:0 4px 12px rgba(0,0,0,.2);
+}
+
+.card img{
+    width:100%;
+    height:250px;
+    object-fit:contain;
+}
+
+.name{
+    margin-top:10px;
+    font-size:20px;
+    line-height:28px;
+    color:#0F1111;
+}
+
+.rating{
+    margin:10px 0;
+    color:#ff9900;
+    font-size:18px;
+}
+
+.rating span{
+    color:#007185;
+    font-size:16px;
+}
+
+.buy{
+    color:#565959;
+    margin-bottom:10px;
+}
+
+.price{
+    font-size:40px;
+    color:#000;
+}
+
+.price small{
+    font-size:18px;
+    vertical-align:top;
+}
+
+.mrp{
+    color:#565959;
+    margin:5px 0;
+}
+
+.mrp del{
+    color:#565959;
+}
+
+.offer{
+    color:green;
+    font-weight:bold;
+}
+
+.delivery{
+    margin-top:10px;
+    font-size:15px;
+}
+
+.btn{
+    margin-top:15px;
+    width:100%;
+    border:none;
+    background:#FFD814;
+    padding:12px;
+    border-radius:30px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+.btn:hover{
+    background:#F7CA00;
+}
+</style>
+
+</head>
+<body>
+
+<div class="title">
+    <h2>Results</h2>
+    <p>Check each product page for other buying options.</p>
+</div>
+
+<div class="container">
+
+    <!-- Card 1 -->
+    <div class="card">
+        <img src="https://m.media-amazon.com/images/I/71o4XEEvEVL._AC_UL480_FMwebp_QL65_.jpg">
+        <div class="name">
+            LG 7 Kg 5 Star Wind Jet Dry Semi-Automatic Top Loading Washing Machine
+        </div>
+
+        <div class="rating">
+            ★★★★☆ <span>(8.2K)</span>
+        </div>
+
+        <div class="buy">
+            1K+ bought in past month
+        </div>
+
+        <div class="price">
+            <small>₹</small>11,990
+        </div>
+
+        <div class="mrp">
+            M.R.P. <del>₹16,090</del> (25% off)
+        </div>
+
+        <div class="delivery">
+            FREE delivery as soon as Friday.
+        </div>
+
+        <button class="btn">Add to cart</button>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="card">
+        <img src="https://m.media-amazon.com/images/I/61h84XYtk0L._AC_UL480_FMwebp_QL65_.jpg">
+        <div class="name">
+            Samsung Smart Choice 8 Kg 5 Star Ecobubble Fully Automatic Washing Machine
+        </div>
+
+        <div class="rating">
+            ★★★★☆ <span>(4.6K)</span>
+        </div>
+
+        <div class="buy">
+            1K+ bought in past month
+        </div>
+
+        <div class="price">
+            <small>₹</small>20,690
+        </div>
+
+        <div class="mrp">
+            M.R.P. <del>₹27,000</del> (23% off)
+        </div>
+
+        <div class="offer">
+            Save ₹1,000 with coupon
+        </div>
+
+        <button class="btn">Add to cart</button>
+    </div>
+
+    
+    <div class="card">
+        <img src="https://m.media-amazon.com/images/I/61EQi2SUXDL._AC_UL480_FMwebp_QL65_.jpg">
+        <div class="name">
+            Samsung 7 Kg 5 Star Eco Bubble Fully Automatic Top Load Washing Machine
+        </div>
+
+        <div class="rating">
+            ★★★★☆ <span>(5.7K)</span>
+        </div>
+
+        <div class="buy">
+            1K+ bought in past month
+        </div>
+
+        <div class="price">
+            <small>₹</small>18,690
+        </div>
+
+        <div class="mrp">
+            M.R.P. <del>₹22,500</del> (17% off)
+        </div>
+
+        <div class="offer">
+            Save ₹750 with coupon
+        </div>
+
+        <button class="btn">Add to cart</button>
+    </div>
+
+   
+    <div class="card">
+        <img src="https://m.media-amazon.com/images/I/71YPrbc018L._AC_UL480_FMwebp_QL65_.jpg">
+        <div class="name">
+            Haier 8 Kg 5 Star Vortex Pulsator Semi Automatic Top Load Washing Machine
+        </div>
+
+        <div class="rating">
+            ★★★★☆ <span>(952)</span>
+        </div>
+
+        <div class="price">
+            <small>₹</small>12,090
+        </div>
+
+        <div class="mrp">
+            M.R.P. <del>₹18,900</del> (36% off)
+        </div>
+
+        <div class="delivery">
+            Only 1 left in stock.
+        </div>
+
+        <button class="btn">Add to cart</button>
+    </div>
+
+    
+    <div class="card">
+        <img src="https://m.media-amazon.com/images/I/71XFlYAjIQL._AC_UL480_FMwebp_QL65_.jpg">
+        <div class="name">
+            Samsung 6.5 Kg 5 Star Semi Automatic Top Load Washing Machine
+        </div>
+
+        <div class="rating">
+            ★★★★☆ <span>(1.6K)</span>
+        </div>
+
+        <div class="buy">
+            300+ bought in past month
+        </div>
+
+        <div class="price">
+            <small>₹</small>9,990
+        </div>
+
+        <div class="mrp">
+            M.R.P. <del>₹12,500</del> (20% off)
+        </div>
+
+        <button class="btn">Add to cart</button>
+    </div>
+
+</div>
+
+</body>
+</html>
